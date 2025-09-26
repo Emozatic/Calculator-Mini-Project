@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="body">
+        <input type="text"class="screen"></input>
+        <button  onclick="answer=''; document.querySelector('.screen').value=answer;">C</button>
+
+
+        <button onclick="answer=answer+'1'; document.querySelector('.screen').value=answer;">1</button>
+
+
+        <button onclick="answer=answer+'2'; document.querySelector('.screen').value=answer;">2</button>
+
+
+        <button onclick="answer=answer+'3'; document.querySelector('.screen').value=answer;">3</button>
+
+
+        <button onclick="answer=answer+'4'; document.querySelector('.screen').value=answer;">4</button>
+
+
+        <button onclick="answer=answer+'5'; document.querySelector('.screen').value=answer;">5</button>
+
+
+        <button onclick="answer=answer+'6'; document.querySelector('.screen').value=answer;">6</button>
+
+
+        <button onclick="answer=answer+'7'; document.querySelector('.screen').value=answer;">7</button>
+
+
+        <button onclick="answer=answer+'8'; document.querySelector('.screen').value=answer;">8</button>
+
+
+        <button onclick="answer=answer+'9'; document.querySelector('.screen').value=answer;">9</button>
+
+
+        <button onclick="answer=answer+'0'; document.querySelector('.screen').value=answer;">0</button>
+
+
+        <button onclick="answer=answer+'+'; document.querySelector('.screen').value=answer;">+</button>
+
+         
+        <button onclick="answer=answer+'-'; document.querySelector('.screen').value=answer;">-</button>
+
+
+        <button onclick="answer=answer+'*'; document.querySelector('.screen').value=answer;">*</button>
+
+
+        <button onclick="answer=answer+'/'; document.querySelector('.screen').value=answer;">/</button>
+
+
+        <button onclick="
+        let result=eval(answer);
+        answer=result; document.querySelector('.screen').value=answer;">=</button>
+
+
+        <button onclick="answer=answer+'.'; document.querySelector('.screen').value=answer;">.</button>
+    </div>
+
+    <script>
+            let answer='';
+            document.querySelector('.screen').value=answer;
+    </script>
+</body>
+</html>
